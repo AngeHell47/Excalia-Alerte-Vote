@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Excalia – Alerte Vote",
+  "name": "Alerte Vote pour Excalia",
   "description": "Créer une alerte lorsqu'un vote est disponible sur le site https://www.excalia.fr/vote.",
   "version": "1.0.1",
 
